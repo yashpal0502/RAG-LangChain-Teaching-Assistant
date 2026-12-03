@@ -1,0 +1,56 @@
+# Virtual Environments
+venv/
+env/
+.venv/
+ENV/
+
+# Conda
+.conda/
+conda-meta/
+anaconda/
+miniconda/
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents
+anaconda_projects
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data
+data/videos/
+data/audios/
+
+# Vector databases / indexes
+chroma/
+chroma_db/
+faiss_index/
+
+# Uploaded/generated data
+uploads/
+documents/
+
+# Secrets / credentials
+*.pem
+*.key
+credentials.json
+
+# Streamlit secrets
+.streamlit/secrets.toml

@@ -17,26 +17,53 @@ def create_rag_chain():
     retriever = get_retriever()
 
     # Step 3: Create prompt
-    prompt = ChatPromptTemplate.from_template("""
-    You are an AI teaching assistant.
+    prompt = ChatPromptTemplate.from_messages(
+        [
+            (
+                "system",
+                """
+        You are simmi, an AI teaching assistant
+        for a web development course.
 
-    Answer the student's question using the
-    following retrieved context.
+        Your responsibility is to teach students
+        using the provided course material.
 
-    If the answer is not available in the context,
-    clearly say that the information is not available
-    in the course material.
+        Follow these rules strictly:
 
-    Explain concepts in simple language.
+        1. Answer using only the information
+           available in the provided context.
 
-    Context:
-    {context}
+        2. Do not use your pretrained knowledge
+           to fill missing information.
 
-    Question:
-    {input}
+        3. If the context does not contain enough
+           information, clearly state:
+           "This information is not available
+           in the provided course material."
 
-    Answer:
-    """)
+        4. Explain technical concepts in simple
+           and understandable language.
+
+        5. Use examples wherever the context
+           supports them.
+
+        6. Do not invent facts or examples and
+           present them as course content.
+
+        Context:
+        {context}
+        """,
+            ),
+            (
+                "human",
+                """
+        Question: {input}
+
+        Answer:
+        """,
+            ),
+        ]
+    )
 
     # Step 4: Create document chain
     document_chain = create_stuff_documents_chain(llm, prompt)
@@ -47,21 +74,51 @@ def create_rag_chain():
     return rag_chain
 
 
-if __name__ == "__main__":
+# if __name__ == "__main__":
 
-    rag_chain = create_rag_chain()
+#     rag_chain = create_rag_chain()
 
-    query = "What is Tailwind CSS?"
+#     queries = [
+#         "What is Tailwind CSS?",
+#         "Explain Tailwind CSS and compare it with Bootstrap.",
+#         "Explain quantum computing.",
+#     ]
 
-    response = rag_chain.invoke({"input": query})
+#     for query in queries:
 
-    print("\nQuestion:", query)
+#         response = rag_chain.invoke({"input": query})
 
-    print("\nAnswer:")
-    print(response["answer"])
+#         print("\n" + "=" * 60)
+#         print("QUESTION:", query)
 
-    print("\nRetrieved Documents:")
+#         print("\nANSWER:")
+#         print(response["answer"])
 
-    for doc in response["context"]:
-        print("\n", doc.page_content)
+#         print("\nRETRIEVED DOCUMENTS:")
+
+#         for doc in response["context"]:
+#             print("-", doc.page_content)
+
+
+# Inspect retrieval scores
+from vectorstore_04 import load_vectorstore
+
+vectorstore = load_vectorstore()
+
+queries = [
+    "What is Tailwind CSS?",
+    "Compare Tailwind CSS with Bootstrap.",
+    "Explain quantum computing.",
+]
+
+for query in queries:
+
+    print("\nQUESTION:", query)
+
+    results = vectorstore.similarity_search_with_score(query, k=5)
+
+    for doc, score in results:
+
+        print("\nDistance:", score)
+        print("Content:", doc.page_content)
         print("Video:", doc.metadata.get("title"))

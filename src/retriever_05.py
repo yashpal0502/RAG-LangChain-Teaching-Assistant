@@ -11,17 +11,51 @@ def get_retriever():
     return retriever
 
 
-if __name__ == "__main__":
+def retrieve_relevant_documents(query, threshold=0.60):
 
-    retriever = get_retriever()
+    vectorstore = load_vectorstore()
 
-    query = "What is Tailwind CSS?"
+    results = vectorstore.similarity_search_with_score(query, k=5)
 
-    results = retriever.invoke(query)
+    relevant_docs = []
 
-    for i, doc in enumerate(results, start=1):
-        print(f"\nResult {i}")
-        print("Content:", doc.page_content)
-        print("Metadata:", doc.metadata)
+    for doc, distance in results:
+
+        if distance <= threshold:
+
+            relevant_docs.append(doc)
+
+    return relevant_docs
 
 
+# if __name__ == "__main__":
+
+#     retriever = get_retriever()
+
+#     query = "What is Tailwind CSS?"
+
+#     results = retriever.invoke(query)
+
+#     for i, doc in enumerate(results, start=1):
+#         print(f"\nResult {i}")
+#         print("Content:", doc.page_content)
+#         print("Metadata:", doc.metadata)
+
+
+queries = [
+    "What is Tailwind CSS?",
+    "Compare Tailwind CSS with Bootstrap.",
+    "Explain quantum computing.",
+]
+
+for query in queries:
+
+    print("\nQUESTION:", query)
+
+    docs = retrieve_relevant_documents(query, threshold=0.60)
+
+    if not docs:
+        print("No relevant information found.")
+
+    for doc in docs:
+        print("-", doc.page_content)

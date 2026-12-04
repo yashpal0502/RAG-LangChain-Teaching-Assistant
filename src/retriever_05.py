@@ -1,4 +1,5 @@
 from vectorstore_04 import load_vectorstore
+from langchain_core.runnables import RunnableLambda
 
 
 def get_retriever():
@@ -26,6 +27,19 @@ def retrieve_relevant_documents(query, threshold=0.60):
             relevant_docs.append(doc)
 
     return relevant_docs
+
+
+def get_filtered_retriever(threshold=0.60):
+
+    def retrieve(inputs):
+
+        query = inputs["input"]
+
+        documents = retrieve_relevant_documents(query, threshold=threshold)
+
+        return documents
+
+    return RunnableLambda(retrieve)
 
 
 # if __name__ == "__main__":

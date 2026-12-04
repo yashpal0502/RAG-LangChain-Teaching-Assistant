@@ -5,7 +5,7 @@ from langchain_classic.chains import create_retrieval_chain
 from langchain_classic.chains.combine_documents import create_stuff_documents_chain
 
 from config import LLM_MODEL
-from retriever_05 import get_retriever
+from retriever_05 import get_filtered_retriever
 
 
 def create_rag_chain():
@@ -14,7 +14,7 @@ def create_rag_chain():
     llm = ChatOllama(model=LLM_MODEL, temperature=0)
 
     # Step 2: Get retriever
-    retriever = get_retriever()
+    retriever = get_filtered_retriever(threshold=0.60)
 
     # Step 3: Create prompt
     prompt = ChatPromptTemplate.from_messages(
@@ -74,51 +74,84 @@ def create_rag_chain():
     return rag_chain
 
 
-# if __name__ == "__main__":
+def create_document_chain():
 
-#     rag_chain = create_rag_chain()
+    llm = ChatOllama(model=LLM_MODEL, temperature=0)
 
-#     queries = [
-#         "What is Tailwind CSS?",
-#         "Explain Tailwind CSS and compare it with Bootstrap.",
-#         "Explain quantum computing.",
-#     ]
+    prompt = ChatPromptTemplate.from_messages(
+        [
+            (
+                "system",
+                """
+            You are simmi, an AI teaching assistant.
 
-#     for query in queries:
+            Answer using only the provided context.
 
-#         response = rag_chain.invoke({"input": query})
+            Do not use pretrained knowledge to fill
+            missing information.
 
-#         print("\n" + "=" * 60)
-#         print("QUESTION:", query)
+            If the context does not contain enough
+            information, say that the information is
+            not available in the course material.
 
-#         print("\nANSWER:")
-#         print(response["answer"])
+            Explain concepts in simple language.
 
-#         print("\nRETRIEVED DOCUMENTS:")
+            Context:
+            {context}
+            """,
+            ),
+            ("human", "Question: {input}"),
+        ]
+    )
 
-#         for doc in response["context"]:
-#             print("-", doc.page_content)
+    return create_stuff_documents_chain(llm, prompt)
 
 
-# Inspect retrieval scores
-from vectorstore_04 import load_vectorstore
+def ask_question(query):
 
-vectorstore = load_vectorstore()
+    # Step 1: Retrieve filtered documents
+    retriever = get_filtered_retriever(threshold=0.60)
 
-queries = [
-    "What is Tailwind CSS?",
-    "Compare Tailwind CSS with Bootstrap.",
-    "Explain quantum computing.",
-]
+    documents = retriever.invoke({"input": query})
 
-for query in queries:
+    # Step 2: Check whether documents exist
+    if not documents:
 
-    print("\nQUESTION:", query)
+        return {
+            "answer": (
+                "This information is not available " "in the provided course material."
+            ),
+            "context": [],
+        }
 
-    results = vectorstore.similarity_search_with_score(query, k=5)
+    # Step 3: Create the document chain
+    document_chain = create_document_chain()
 
-    for doc, score in results:
+    # Step 4: Generate answer using existing documents
+    answer = document_chain.invoke({"input": query, "context": documents})
 
-        print("\nDistance:", score)
-        print("Content:", doc.page_content)
-        print("Video:", doc.metadata.get("title"))
+    return {"answer": answer, "context": documents}
+
+
+if __name__ == "__main__":
+
+    queries = [
+        "What is Tailwind CSS?",
+        "Explain Tailwind CSS and compare it with Bootstrap.",
+        "Explain quantum computing.",
+    ]
+
+    for query in queries:
+
+        response = ask_question(query)
+
+        print("\n" + "=" * 60)
+        print("QUESTION:", query)
+
+        print("\nANSWER:")
+        print(response["answer"])
+
+        print("\nRETRIEVED DOCUMENTS:")
+
+        for doc in response["context"]:
+            print("-", doc.page_content)

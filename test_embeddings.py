@@ -1,4 +1,4 @@
-from src.embeddings_03 import get_embedding_model, generate_query_embedding
+from src.embeddings_03 import generate_query_embedding
 
 # embeddings = get_embedding_model()
 

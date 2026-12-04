@@ -4,10 +4,8 @@ from pathlib import Path
 import whisper
 import json
 
-root_dir = Path(__file__).resolve().parent.parent
+from config import root_dir, video_dir, audio_dir
 
-video_dir = root_dir / "data" / "videos"
-audio_dir = root_dir / "data" / "audios"
 video_files = list(video_dir.glob("*"))
 print(video_files)
 
@@ -70,7 +68,7 @@ def transcribe_audio():
 
         chunks = []
 
-        for segment in result["segment"]:
+        for segment in result["segments"]:
             chunks.append(
                 {
                     "number": number,

@@ -37,6 +37,8 @@ Thumbs.db
 # Data
 data/videos/
 data/audios/
+data/vectorstore/
+data/embeddings/
 
 # Vector databases / indexes
 chroma/

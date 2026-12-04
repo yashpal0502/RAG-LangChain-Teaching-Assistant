@@ -1,11 +1,8 @@
 import json
-from pathlib import Path
 
 from langchain_core.documents import Document
 
-root_dir = Path(__file__).resolve().parent.parent
-
-json_dir = root_dir / "data" / "jsons"
+from config import json_dir
 
 
 def load_documents():

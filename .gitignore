@@ -1,58 +1,44 @@
-# Virtual Environments
-venv/
-env/
-.venv/
-ENV/
+# Environment
+.env
+.env.*
 
-# Conda
-.conda/
-conda-meta/
-anaconda/
-miniconda/
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+
+# Audio
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.flac
+
+# Video
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Vector Database
+backend/data/vectorstore/
+backend/data/audios/
+backend/data/videos/
+
+# ML artifacts
+*.pkl
+*.pickle
+*.joblib
 
 # Jupyter
 .ipynb_checkpoints/
-.virtual_documents
-anaconda_projects
-
-# Python cache
-__pycache__/
-*.pyc
-
-# Environment variables
-.env
-.env.*
 
 # IDE
 .vscode/
 .idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Data
-data/videos/
-data/audios/
-data/vectorstore/
-data/embeddings/
-
-# Vector databases / indexes
-chroma/
-chroma_db/
-faiss_index/
-
-# Uploaded/generated data
-uploads/
-documents/
-
-# Secrets / credentials
-*.pem
-*.key
-credentials.json
-
-# Streamlit secrets
-.streamlit/secrets.toml

@@ -1,0 +1,383 @@
+{
+  "chunks": [
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 0.0,
+      "end": 2.5,
+      "text": " Guys, I told you about Tailwind CSS."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 2.5,
+      "end": 6.38,
+      "text": " In this video, you have to use it and design a basic layout"
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 6.38,
+      "end": 7.92,
+      "text": " so that your confidence increases."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 7.92,
+      "end": 11.76,
+      "text": " Like this video and write Sigma Patch Over in the comment section below."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 11.76,
+      "end": 13.38,
+      "text": " Let's go to the computer screen."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 13.38,
+      "end": 15.38,
+      "text": " Let's roll the intro."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 23.1,
+      "end": 25.34,
+      "text": " So, first of all, everyone write in the comment section"
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 25.34,
+      "end": 28.54,
+      "text": " Congrats for the century because this is the 100th video."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 28.54,
+      "end": 34.379999999999995,
+      "text": " And when I started this course, I never thought that 100 videos will be made and will be made so easily."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 34.379999999999995,
+      "end": 37.879999999999995,
+      "text": " And it took a lot of hard work, but we have done it."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 37.879999999999995,
+      "end": 39.26,
+      "text": " Finally, we have done it."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 39.26,
+      "end": 42.76,
+      "text": " And I am really proud that we have completed 100 videos."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 42.76,
+      "end": 46.14,
+      "text": " And this course went so well, you gave so much love."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 46.14,
+      "end": 52.379999999999995,
+      "text": " So, with that said, we are going to do a card designing exercise with Tailwind CSS."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 52.379999999999995,
+      "end": 56.04,
+      "text": " You have to use Tailwind CSS to design a layout."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 56.04,
+      "end": 58.04,
+      "text": " So, this is the layout that you have to make."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 58.04,
+      "end": 60.62,
+      "text": " Installing VS Code, you have to make this."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 60.62,
+      "end": 63.58,
+      "text": " Now you don't have to match the font, you just have to make it roughly."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 63.58,
+      "end": 67.58,
+      "text": " And this one is written, you don't have to bring it."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 67.58,
+      "end": 68.8,
+      "text": " Just make this from here."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 68.8,
+      "end": 71.8,
+      "text": " And this title and this is written, you have to make it."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 71.8,
+      "end": 73.8,
+      "text": " If you remember, we have done it before."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 73.8,
+      "end": 77.8,
+      "text": " And you will tell me in the comment section which exercise number we have done."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 77.8,
+      "end": 80.46000000000001,
+      "text": " But you also have to do it with the help of Tailwind CSS."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 80.46000000000001,
+      "end": 83.03999999999999,
+      "text": " So, I write the problem statement here."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 83.04,
+      "end": 87.04,
+      "text": " In the problem statement, I will write that design..."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 87.04,
+      "end": 100.80000000000001,
+      "text": " And here I will write index.html design layout.png using NodeJS and Tailwind CSS."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 100.80000000000001,
+      "end": 103.80000000000001,
+      "text": " Now you will say, why did you write NodeJS?"
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 103.80000000000001,
+      "end": 108.54,
+      "text": " All the Tailwind setup that I had made in the last video, you have to do it now."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 108.54,
+      "end": 110.54,
+      "text": " I mean, you have to do it from the beginning."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 110.54,
+      "end": 112.30000000000001,
+      "text": " You have to practice."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 112.3,
+      "end": 114.3,
+      "text": " I don't know if you have to do it or not."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 114.3,
+      "end": 115.3,
+      "text": " You will make it after that."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 115.3,
+      "end": 119.3,
+      "text": " And this play.tailwindcss.com which I told you in the last video,"
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 119.3,
+      "end": 123.3,
+      "text": " don't think that you have become very smart by learning play.tailwindcss.com"
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 123.3,
+      "end": 125.8,
+      "text": " and you can make the layout and catch me."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 125.8,
+      "end": 132.3,
+      "text": " No, I want you to do the proper NodeJS installation,"
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 132.3,
+      "end": 135.3,
+      "text": " which I have given the steps and have also uploaded the code on GitHub."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 135.3,
+      "end": 137.3,
+      "text": " You have to do it step by step."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 137.3,
+      "end": 139.3,
+      "text": " So, you guys go and do it."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 139.3,
+      "end": 141.3,
+      "text": " And till I upload the code on GitHub,"
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 141.3,
+      "end": 143.3,
+      "text": " and you guys also access this playlist."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 143.3,
+      "end": 145.3,
+      "text": " Either click and bookmark or click and save."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 145.3,
+      "end": 147.3,
+      "text": " Where will you click and save?"
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 147.3,
+      "end": 149.3,
+      "text": " Click here and save."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 149.3,
+      "end": 153.3,
+      "text": " And along with that, please go to the first video and give me 5 stars."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 153.3,
+      "end": 155.3,
+      "text": " I feel good from the heart."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 155.3,
+      "end": 157.3,
+      "text": " I have completed 100 videos in this free course."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 157.3,
+      "end": 160.3,
+      "text": " And I just ask you guys that in the first video,"
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 160.3,
+      "end": 163.3,
+      "text": " give me 5 stars that how is this course?"
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 163.3,
+      "end": 165.3,
+      "text": " And if you do this, I will feel good from the heart."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 165.3,
+      "end": 167.3,
+      "text": " That's all for now, guys."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 167.3,
+      "end": 169.3,
+      "text": " Thank you so much for watching this video."
+    },
+    {
+      "number": "100",
+      "title": "Exercise 17 - Design This Layout",
+      "start": 169.3,
+      "end": 171.3,
+      "text": " I will see you next time."
+    }
+  ],
+  "text": " Guys, I told you about Tailwind CSS. In this video, you have to use it and design a basic layout so that your confidence increases. Like this video and write Sigma Patch Over in the comment section below. Let's go to the computer screen. Let's roll the intro. So, first of all, everyone write in the comment section Congrats for the century because this is the 100th video. And when I started this course, I never thought that 100 videos will be made and will be made so easily. And it took a lot of hard work, but we have done it. Finally, we have done it. And I am really proud that we have completed 100 videos. And this course went so well, you gave so much love. So, with that said, we are going to do a card designing exercise with Tailwind CSS. You have to use Tailwind CSS to design a layout. So, this is the layout that you have to make. Installing VS Code, you have to make this. Now you don't have to match the font, you just have to make it roughly. And this one is written, you don't have to bring it. Just make this from here. And this title and this is written, you have to make it. If you remember, we have done it before. And you will tell me in the comment section which exercise number we have done. But you also have to do it with the help of Tailwind CSS. So, I write the problem statement here. In the problem statement, I will write that design... And here I will write index.html design layout.png using NodeJS and Tailwind CSS. Now you will say, why did you write NodeJS? All the Tailwind setup that I had made in the last video, you have to do it now. I mean, you have to do it from the beginning. You have to practice. I don't know if you have to do it or not. You will make it after that. And this play.tailwindcss.com which I told you in the last video, don't think that you have become very smart by learning play.tailwindcss.com and you can make the layout and catch me. No, I want you to do the proper NodeJS installation, which I have given the steps and have also uploaded the code on GitHub. You have to do it step by step. So, you guys go and do it. And till I upload the code on GitHub, and you guys also access this playlist. Either click and bookmark or click and save. Where will you click and save? Click here and save. And along with that, please go to the first video and give me 5 stars. I feel good from the heart. I have completed 100 videos in this free course. And I just ask you guys that in the first video, give me 5 stars that how is this course? And if you do this, I will feel good from the heart. That's all for now, guys. Thank you so much for watching this video. I will see you next time."
+}

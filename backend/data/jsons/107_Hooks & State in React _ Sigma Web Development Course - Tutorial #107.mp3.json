@@ -1,0 +1,2420 @@
+{
+    "chunks": [
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 0.0,
+            "end": 2.0,
+            "text": " React has a concept of hooks."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 2.0,
+            "end": 5.6000000000000005,
+            "text": " Hooks are basically some functions of React functional components."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 5.6000000000000005,
+            "end": 8.6,
+            "text": " They enhance capabilities and add some features to it."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 8.6,
+            "end": 11.4,
+            "text": " Like useStateHook provides you with a state."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 11.4,
+            "end": 13.8,
+            "text": " We will see such hooks in the coming videos."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 13.8,
+            "end": 18.6,
+            "text": " But in today's video, we will understand what are hooks and how states can be made in React."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 18.6,
+            "end": 22.6,
+            "text": " You just have to like this video and write ReactOP in the comment section below."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 22.6,
+            "end": 24.0,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 24.0,
+            "end": 25.6,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 30.6,
+            "end": 37.4,
+            "text": " Alright guys, so we will start by creating a new VEET app."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 37.4,
+            "end": 41.2,
+            "text": " So in video number 107, I will create a new VEET app."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 41.2,
+            "end": 42.8,
+            "text": " And what will I write here?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 42.8,
+            "end": 47.0,
+            "text": " I will go to the VEET website and write VEET."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 47.0,
+            "end": 50.0,
+            "text": " And after writing VEET here, I will click on Get Started."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 50.0,
+            "end": 51.8,
+            "text": " Because I have to create a React app."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 51.8,
+            "end": 53.2,
+            "text": " I will click on React."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 53.2,
+            "end": 56.0,
+            "text": " And I will copy and paste all the commands there."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 56.0,
+            "end": 57.2,
+            "text": " This is the standard way."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 57.2,
+            "end": 61.0,
+            "text": " So let's do npm create VEET at the latest."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 61.0,
+            "end": 63.0,
+            "text": " And what will happen by doing this?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 63.0,
+            "end": 65.0,
+            "text": " A new app will be created here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 65.0,
+            "end": 68.60000000000001,
+            "text": " So I will name the project StateIntro."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 68.60000000000001,
+            "end": 70.8,
+            "text": " Because I will tell you about the states."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 70.8,
+            "end": 73.2,
+            "text": " I will use the arrow key and select React."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 73.2,
+            "end": 75.80000000000001,
+            "text": " After selecting React, I will select JavaScript."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 75.80000000000001,
+            "end": 77.4,
+            "text": " And what will I do here?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 77.4,
+            "end": 79.2,
+            "text": " I will go inside StateIntro."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 79.2,
+            "end": 81.2,
+            "text": " This app is basically created by me."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 81.2,
+            "end": 84.2,
+            "text": " So I will open it in VS Code by pressing Shift-Right."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 84.2,
+            "end": 86.0,
+            "text": " And I will write npm install here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 86.0,
+            "end": 89.6,
+            "text": " And I will tell you about the states and hooks here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 89.6,
+            "end": 91.0,
+            "text": " So see what happens."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 91.0,
+            "end": 96.0,
+            "text": " What happens is that this app has been created as a basic React app."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 96.0,
+            "end": 100.6,
+            "text": " If I run npm dev here, a dev server will open."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 100.6,
+            "end": 103.6,
+            "text": " In which we have got an app of VEET plus React."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 103.6,
+            "end": 105.6,
+            "text": " If you look here, a counter is running."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 105.6,
+            "end": 107.6,
+            "text": " And you will see one most important thing."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 107.6,
+            "end": 111.4,
+            "text": " Whenever we work in React, our page does not reload."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 111.4,
+            "end": 112.2,
+            "text": " Which is amazing."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 112.2,
+            "end": 114.2,
+            "text": " Because whenever we work like this."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 114.4,
+            "end": 119.8,
+            "text": " If you say count is 29, then I can also do it by asking question mark count is equal to 2928."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 119.8,
+            "end": 123.60000000000001,
+            "text": " But what is happening here is that everything is happening without reloading the page."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 123.60000000000001,
+            "end": 127.0,
+            "text": " One of the biggest USP of React is that without reloading the page,"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 127.0,
+            "end": 129.6,
+            "text": " you can switch from one page to the other."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 129.6,
+            "end": 131.0,
+            "text": " You can see the example of YouTube."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 131.0,
+            "end": 133.4,
+            "text": " If you click on YouTube, then see the page is not reloading."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 133.4,
+            "end": 135.4,
+            "text": " If you back, then see the page is not reloading."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 135.4,
+            "end": 138.4,
+            "text": " Simply you are coming to the page on which you have to go."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 138.4,
+            "end": 140.4,
+            "text": " And very smoothly only those things change."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 140.4,
+            "end": 142.6,
+            "text": " Which should actually change in the page."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 142.6,
+            "end": 145.79999999999998,
+            "text": " For example, if you navigate in YouTube, then the nav bar remains the same."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 145.79999999999998,
+            "end": 148.6,
+            "text": " And after that what happens is that this thing remains the same."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 148.6,
+            "end": 151.4,
+            "text": " Which should change, only that thing changes."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 151.4,
+            "end": 152.79999999999998,
+            "text": " So what are React hooks?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 152.79999999999998,
+            "end": 153.79999999999998,
+            "text": " Let's know about this."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 153.79999999999998,
+            "end": 162.4,
+            "text": " React hooks are some functions which help us to access React features in the functional component while being in React."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 162.4,
+            "end": 163.6,
+            "text": " What did I say?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 163.6,
+            "end": 164.79999999999998,
+            "text": " Let me explain."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 164.79999999999998,
+            "end": 168.6,
+            "text": " What happens is that when we make a React app here,"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 168.6,
+            "end": 170.4,
+            "text": " then we have to make a state."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 170.4,
+            "end": 173.8,
+            "text": " This is the concept of state in React which I will tell you about."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 173.8,
+            "end": 178.4,
+            "text": " But before that I want to let you know what are hooks in general."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 178.4,
+            "end": 181.4,
+            "text": " So hooks in general are some functions."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 181.4,
+            "end": 182.6,
+            "text": " Like this is a use state."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 182.6,
+            "end": 183.6,
+            "text": " This is a function."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 183.6,
+            "end": 184.20000000000002,
+            "text": " What does it do?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 184.20000000000002,
+            "end": 189.20000000000002,
+            "text": " It provides us a state and a function which updates the state."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 189.20000000000002,
+            "end": 193.6,
+            "text": " That is, if I wrote count set count and I wrote is equal to use state zero,"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 193.6,
+            "end": 196.0,
+            "text": " then it means that make a state called count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 196.0,
+            "end": 197.20000000000002,
+            "text": " Listen to me carefully."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 197.20000000000002,
+            "end": 199.20000000000002,
+            "text": " Make a state called count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 199.39999999999998,
+            "end": 202.79999999999998,
+            "text": " And make the initial value of that state called count zero."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 202.79999999999998,
+            "end": 206.2,
+            "text": " So the first argument of use state is the initial value."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 206.2,
+            "end": 208.6,
+            "text": " So the initial value of count is zero."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 208.6,
+            "end": 214.2,
+            "text": " And along with that make a function which helps to update this count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 214.2,
+            "end": 215.39999999999998,
+            "text": " So what did I do here?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 215.39999999999998,
+            "end": 218.0,
+            "text": " I wrote count set count is equal to use state zero."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 218.0,
+            "end": 221.6,
+            "text": " Which means make a state called count whose initial value is zero."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 221.6,
+            "end": 224.2,
+            "text": " And there should be such a function set count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 224.2,
+            "end": 228.6,
+            "text": " There should be such a function set count which can update this count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 228.6,
+            "end": 229.2,
+            "text": " Okay?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 229.2,
+            "end": 230.2,
+            "text": " Are you getting it?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 230.2,
+            "end": 231.4,
+            "text": " So count is a state."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 231.4,
+            "end": 232.79999999999998,
+            "text": " This is its initial value."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 232.79999999999998,
+            "end": 236.79999999999998,
+            "text": " And this is a function which I can run and change the state at any time."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 236.79999999999998,
+            "end": 239.79999999999998,
+            "text": " And whenever I run set count, what will happen?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 239.79999999999998,
+            "end": 244.6,
+            "text": " Then wherever the value of count is, it will be updated."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 244.6,
+            "end": 246.4,
+            "text": " Whatever I gave to set count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 246.4,
+            "end": 248.2,
+            "text": " Now how to use it?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 248.2,
+            "end": 250.6,
+            "text": " So see, we made a button here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 250.6,
+            "end": 252.0,
+            "text": " We said count is count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 252.0,
+            "end": 252.6,
+            "text": " Okay?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 252.6,
+            "end": 253.6,
+            "text": " And I do one thing."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 253.6,
+            "end": 255.2,
+            "text": " How about we code it from scratch?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 255.2,
+            "end": 257.0,
+            "text": " How about we code it from scratch?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 257.0,
+            "end": 257.4,
+            "text": " Okay?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 257.4,
+            "end": 258.79999999999995,
+            "text": " Let's code it from scratch."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 258.79999999999995,
+            "end": 260.59999999999997,
+            "text": " So what can we do here?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 260.59999999999997,
+            "end": 263.59999999999997,
+            "text": " We can say that there is a count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 263.59999999999997,
+            "end": 264.0,
+            "text": " Okay?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 264.0,
+            "end": 267.2,
+            "text": " I will write here and I will write the count is."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 267.2,
+            "end": 270.2,
+            "text": " Then I will put curly brackets here because I am writing a value of JavaScript."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 270.2,
+            "end": 270.79999999999995,
+            "text": " Count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 270.79999999999995,
+            "end": 274.0,
+            "text": " So I told you in the last video that whenever we have to put a JavaScript variable,"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 274.0,
+            "end": 276.2,
+            "text": " then we use curly brackets like this."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 276.2,
+            "end": 276.79999999999995,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 276.79999999999995,
+            "end": 278.0,
+            "text": " The count will come after writing zero."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 278.0,
+            "end": 279.4,
+            "text": " You can see here the count is."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 279.4,
+            "end": 280.79999999999995,
+            "text": " Now I will refresh it, so zero will come."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 280.79999999999995,
+            "end": 281.2,
+            "text": " Okay?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 281.2,
+            "end": 282.4,
+            "text": " So count is zero."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 282.4,
+            "end": 282.79999999999995,
+            "text": " Great."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 282.79999999999995,
+            "end": 283.59999999999997,
+            "text": " Very good."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 283.59999999999997,
+            "end": 284.79999999999995,
+            "text": " Count is zero."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 285.0,
+            "end": 288.8,
+            "text": " How about if I make the initial value of this count 10 and refresh it?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 288.8,
+            "end": 291.2,
+            "text": " So see here, count is 10."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 291.2,
+            "end": 294.6,
+            "text": " Because the initial value of count is 10."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 294.6,
+            "end": 296.8,
+            "text": " Now I am saying that whenever I make a button,"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 296.8,
+            "end": 301.0,
+            "text": " now I will say that this is a button."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 301.0,
+            "end": 303.0,
+            "text": " Whenever you click on this button,"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 303.0,
+            "end": 304.8,
+            "text": " the value of count will be updated."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 304.8,
+            "end": 307.8,
+            "text": " So I will make a function called onclick."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 307.8,
+            "end": 311.2,
+            "text": " And we will talk about it later on how to handle events."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 311.2,
+            "end": 312.8,
+            "text": " But for now, bear with me."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 312.8,
+            "end": 313.8,
+            "text": " It is a very simple thing."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 313.8,
+            "end": 316.6,
+            "text": " I have given a function called onclick here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 316.6,
+            "end": 319.2,
+            "text": " So I have put onclick is equal to and then this curly bracket."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 319.2,
+            "end": 321.40000000000003,
+            "text": " Which means that I am going to write some JavaScript in it."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 321.40000000000003,
+            "end": 324.0,
+            "text": " And I will say that I am going to write a function."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 324.0,
+            "end": 326.40000000000003,
+            "text": " And I will make that function here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 326.40000000000003,
+            "end": 328.8,
+            "text": " And I will say set count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 328.8,
+            "end": 331.2,
+            "text": " And I will do count plus one."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 331.2,
+            "end": 333.8,
+            "text": " So whatever is the initial value of count plus one."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 333.8,
+            "end": 335.8,
+            "text": " So you see here I have updated count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 335.8,
+            "end": 338.2,
+            "text": " So it will keep updating like this."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 338.2,
+            "end": 339.0,
+            "text": " I will refresh it."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 339.0,
+            "end": 341.40000000000003,
+            "text": " The initial value that was given 10 will come again."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 341.40000000000003,
+            "end": 342.2,
+            "text": " Okay?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 342.2,
+            "end": 344.2,
+            "text": " So here the button that I have made."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 344.2,
+            "end": 345.0,
+            "text": " What will it do?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 345.0,
+            "end": 348.2,
+            "text": " First of all, the value of count was zero here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 348.2,
+            "end": 348.59999999999997,
+            "text": " Okay?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 348.59999999999997,
+            "end": 350.4,
+            "text": " Because the value of count was zero here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 350.4,
+            "end": 352.59999999999997,
+            "text": " So what happened is that"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 352.59999999999997,
+            "end": 353.59999999999997,
+            "text": " zero came here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 353.59999999999997,
+            "end": 354.8,
+            "text": " The count is zero."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 354.8,
+            "end": 356.59999999999997,
+            "text": " Whenever I click on this button."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 356.59999999999997,
+            "end": 359.0,
+            "text": " So the value of count should be count plus one."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 359.0,
+            "end": 360.0,
+            "text": " Set count count plus one."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 360.0,
+            "end": 361.8,
+            "text": " Whatever I will give in set count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 361.8,
+            "end": 363.59999999999997,
+            "text": " The value of count will be updated by it."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 363.59999999999997,
+            "end": 365.59999999999997,
+            "text": " So as soon as I do set count count plus one."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 365.59999999999997,
+            "end": 366.59999999999997,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 366.59999999999997,
+            "end": 368.0,
+            "text": " That the value of count will be zero to one."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 368.0,
+            "end": 368.59999999999997,
+            "text": " One to two."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 368.59999999999997,
+            "end": 369.8,
+            "text": " Two to three."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 369.8,
+            "end": 371.4,
+            "text": " If I want, I can also make it minus one."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 371.4,
+            "end": 372.0,
+            "text": " It is not necessary."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 372.0,
+            "end": 373.4,
+            "text": " Suppose I make initial value 100."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 373.4,
+            "end": 374.59999999999997,
+            "text": " And set count minus one."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 374.59999999999997,
+            "end": 376.59999999999997,
+            "text": " So it will become a decrement counter."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 376.59999999999997,
+            "end": 377.59999999999997,
+            "text": " If I refresh it, then see."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 377.59999999999997,
+            "end": 378.79999999999995,
+            "text": " It will run in reverse."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 378.79999999999995,
+            "end": 380.0,
+            "text": " It is not necessary that it increases."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 380.0,
+            "end": 381.0,
+            "text": " Whatever value I put."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 381.0,
+            "end": 382.2,
+            "text": " If I put a fixed value."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 382.2,
+            "end": 384.59999999999997,
+            "text": " Suppose I write count multiply by."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 384.59999999999997,
+            "end": 387.4,
+            "text": " Or I make count star star two."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 387.4,
+            "end": 388.0,
+            "text": " Okay?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 388.0,
+            "end": 390.79999999999995,
+            "text": " So if I write 100 here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 390.79999999999995,
+            "end": 392.0,
+            "text": " So what will it do?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 392.0,
+            "end": 393.0,
+            "text": " It will keep increasing."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 393.0,
+            "end": 394.4,
+            "text": " See infinity has happened at one time."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 394.4,
+            "end": 394.79999999999995,
+            "text": " Okay?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 394.79999999999995,
+            "end": 397.2,
+            "text": " So I am adding count is equal to count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 397.2,
+            "end": 399.0,
+            "text": " Suppose I took two initial values."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 399.0,
+            "end": 400.59999999999997,
+            "text": " And if I refresh it."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 400.6,
+            "end": 402.0,
+            "text": " So initial value count is two."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 402.0,
+            "end": 402.6,
+            "text": " Then four."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 402.6,
+            "end": 403.40000000000003,
+            "text": " Then sixteen."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 403.40000000000003,
+            "end": 404.40000000000003,
+            "text": " Two hundred and fifty-six."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 404.40000000000003,
+            "end": 407.0,
+            "text": " And this is basically squaring."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 407.0,
+            "end": 407.40000000000003,
+            "text": " Okay?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 407.40000000000003,
+            "end": 408.6,
+            "text": " So I can do anything."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 408.6,
+            "end": 410.20000000000005,
+            "text": " If I give a constant in set count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 410.20000000000005,
+            "end": 411.20000000000005,
+            "text": " Suppose four hundred and fifty-five."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 411.20000000000005,
+            "end": 413.40000000000003,
+            "text": " So whenever we click on update count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 413.40000000000003,
+            "end": 414.40000000000003,
+            "text": " It will become four hundred and fifty-five."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 414.40000000000003,
+            "end": 415.6,
+            "text": " So as simple as that."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 415.6,
+            "end": 416.6,
+            "text": " Whatever you put."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 416.6,
+            "end": 418.0,
+            "text": " In this."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 418.0,
+            "end": 420.8,
+            "text": " State will be updated from there."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 420.8,
+            "end": 421.20000000000005,
+            "text": " Okay."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 421.20000000000005,
+            "end": 422.8,
+            "text": " Many people have confusion in their mind."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 422.8,
+            "end": 424.40000000000003,
+            "text": " And that is that why I can't do this."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 424.40000000000003,
+            "end": 426.6,
+            "text": " Let a is equal to five."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 426.6,
+            "end": 427.20000000000005,
+            "text": " Okay?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 427.20000000000005,
+            "end": 429.0,
+            "text": " I say here a."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 429.0,
+            "end": 431.0,
+            "text": " And after doing a."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 431.0,
+            "end": 432.0,
+            "text": " I say here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 432.0,
+            "end": 433.2,
+            "text": " In this function."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 433.2,
+            "end": 435.0,
+            "text": " Many people have this doubt."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 435.0,
+            "end": 436.4,
+            "text": " And I will give the answer."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 436.4,
+            "end": 438.4,
+            "text": " And I say update a."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 438.4,
+            "end": 440.6,
+            "text": " a is equal to a plus one."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 440.6,
+            "end": 442.0,
+            "text": " So why can't we do this?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 442.0,
+            "end": 443.4,
+            "text": " So we can't do this."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 443.4,
+            "end": 444.4,
+            "text": " Why can't we do this?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 444.4,
+            "end": 445.8,
+            "text": " We can't do this because."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 445.8,
+            "end": 447.8,
+            "text": " This is a normal JavaScript variable."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 447.8,
+            "end": 449.8,
+            "text": " We said the count is a."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 449.8,
+            "end": 450.8,
+            "text": " The value of a is five."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 450.8,
+            "end": 452.4,
+            "text": " The count is five will be displayed."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 452.4,
+            "end": 453.4,
+            "text": " The matter ends there."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 453.4,
+            "end": 455.4,
+            "text": " Now when we click on the button."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 455.4,
+            "end": 456.8,
+            "text": " Is equal to update the value of a."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 456.8,
+            "end": 458.0,
+            "text": " Then the value of a will be updated."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 458.0,
+            "end": 460.4,
+            "text": " But the value that has been rendered here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 460.4,
+            "end": 461.0,
+            "text": " That's done."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 461.0,
+            "end": 461.6,
+            "text": " Okay."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 461.6,
+            "end": 463.0,
+            "text": " What does use state do?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 463.0,
+            "end": 464.0,
+            "text": " Use state."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 464.0,
+            "end": 466.0,
+            "text": " Whatever value is being updated."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 466.0,
+            "end": 467.0,
+            "text": " It also keeps updating."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 467.0,
+            "end": 468.6,
+            "text": " So the work of this hook is."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 468.6,
+            "end": 470.4,
+            "text": " That brother if we are from set count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 470.4,
+            "end": 472.0,
+            "text": " If we update the value of count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 472.0,
+            "end": 473.4,
+            "text": " Then wherever the count is being used."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 473.4,
+            "end": 475.0,
+            "text": " It will update the count there."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 475.0,
+            "end": 476.4,
+            "text": " You can't do this like this."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 476.4,
+            "end": 477.4,
+            "text": " Because once you have."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 477.4,
+            "end": 478.8,
+            "text": " I mean you understand something like this."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 478.8,
+            "end": 479.8,
+            "text": " There is a JavaScript program."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 479.8,
+            "end": 481.4,
+            "text": " You printed the value of a."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 481.4,
+            "end": 483.0,
+            "text": " Once you have printed the value of a."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 483.0,
+            "end": 483.8,
+            "text": " Then the matter is over."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 483.8,
+            "end": 484.6,
+            "text": " It was printed."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 484.6,
+            "end": 486.0,
+            "text": " Now if you have changed the value of a."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 486.0,
+            "end": 487.0,
+            "text": " In the program later."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 487.0,
+            "end": 488.0,
+            "text": " Then it will not change."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 488.0,
+            "end": 489.0,
+            "text": " There is no guarantee of it."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 489.0,
+            "end": 490.0,
+            "text": " Because if it was like this."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 490.0,
+            "end": 491.4,
+            "text": " Then there is no need for react."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 491.4,
+            "end": 494.0,
+            "text": " We can do it in our normal JavaScript application."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 494.0,
+            "end": 495.0,
+            "text": " But no, it does not happen."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 495.0,
+            "end": 496.4,
+            "text": " Once one thing is rendered."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 496.4,
+            "end": 497.4,
+            "text": " Then it happens."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 497.4,
+            "end": 499.8,
+            "text": " But use state makes this thing possible."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 499.8,
+            "end": 500.4,
+            "text": " For us."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 500.4,
+            "end": 502.0,
+            "text": " Whenever we run this function."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 502.0,
+            "end": 503.2,
+            "text": " I will revert it again."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 503.2,
+            "end": 505.0,
+            "text": " Whenever we run this function."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 505.0,
+            "end": 506.6,
+            "text": " Then the value of our count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 506.6,
+            "end": 507.6,
+            "text": " Update."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 507.6,
+            "end": 508.8,
+            "text": " So if I wrote here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 508.8,
+            "end": 509.8,
+            "text": " Use state 0."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 509.8,
+            "end": 511.0,
+            "text": " And I wrote here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 511.0,
+            "end": 512.2,
+            "text": " Set count count plus 1."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 512.2,
+            "end": 513.8,
+            "text": " I will make it normal again."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 513.8,
+            "end": 514.6,
+            "text": " Count plus 1."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 514.6,
+            "end": 516.2,
+            "text": " So you see I will refresh it."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 516.2,
+            "end": 517.8000000000001,
+            "text": " Then the value of the count will be updated."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 517.8000000000001,
+            "end": 518.8000000000001,
+            "text": " Will be fine."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 518.8000000000001,
+            "end": 520.8000000000001,
+            "text": " So this was our use state."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 520.8000000000001,
+            "end": 522.4000000000001,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 522.4000000000001,
+            "end": 523.8000000000001,
+            "text": " Now along with the use state."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 523.8000000000001,
+            "end": 524.8000000000001,
+            "text": " There are many more hooks."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 524.8000000000001,
+            "end": 529.0,
+            "text": " Which help us to use the additional features of react."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 529.0,
+            "end": 530.8000000000001,
+            "text": " Like use ref is a hook."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 530.8000000000001,
+            "end": 532.6,
+            "text": " Use context is a hook."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 532.6,
+            "end": 534.4000000000001,
+            "text": " There are many more hooks."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 534.4000000000001,
+            "end": 536.4000000000001,
+            "text": " Hooks in react."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 536.4000000000001,
+            "end": 538.6,
+            "text": " And if I talk about react hooks."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 538.6,
+            "end": 540.6,
+            "text": " So will I get a comprehensive list?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 540.6,
+            "end": 543.2,
+            "text": " We will see in the documentation of react."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 543.2,
+            "end": 544.0,
+            "text": " Now see."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 544.0,
+            "end": 546.0,
+            "text": " You can write the hooks of react yourself."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 546.0,
+            "end": 547.8,
+            "text": " But I will not talk about it."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 547.8,
+            "end": 549.8,
+            "text": " We will only talk about built-in hooks."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 549.8,
+            "end": 551.2,
+            "text": " Use state is a hook."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 551.2,
+            "end": 552.0,
+            "text": " Which does what?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 552.0,
+            "end": 552.8,
+            "text": " See here it is written."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 552.8,
+            "end": 555.2,
+            "text": " Hooks let you use different react features."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 555.2,
+            "end": 556.0,
+            "text": " From your components."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 556.0,
+            "end": 558.0,
+            "text": " You can either use the built-in hooks."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 558.0,
+            "end": 559.2,
+            "text": " Or combine them to build your own."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 559.2,
+            "end": 560.8,
+            "text": " You can also make your own hook."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 560.8,
+            "end": 561.8,
+            "text": " Now see here."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 561.8,
+            "end": 564.6,
+            "text": " State lets a component remember information."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 564.6,
+            "end": 565.2,
+            "text": " Like user input."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 565.2,
+            "end": 566.2,
+            "text": " Which we saw now."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 566.2,
+            "end": 567.8,
+            "text": " Remembered the value of the count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 567.8,
+            "end": 569.8,
+            "text": " Whenever we updated the set count."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 569.8,
+            "end": 571.8,
+            "text": " Then our count was updated."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 571.8,
+            "end": 572.6,
+            "text": " On our page."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 572.6,
+            "end": 574.6,
+            "text": " Along with that there are many more hooks."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 574.6,
+            "end": 575.8,
+            "text": " Like use reducer."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 575.8,
+            "end": 576.8,
+            "text": " Use context."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 576.8,
+            "end": 577.8,
+            "text": " Use ref."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 577.8,
+            "end": 579.1999999999999,
+            "text": " There are many hooks."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 579.1999999999999,
+            "end": 581.5999999999999,
+            "text": " The most important among them is use state and use effect."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 581.5999999999999,
+            "end": 583.5999999999999,
+            "text": " If I choose my favorite hooks."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 583.5999999999999,
+            "end": 585.0,
+            "text": " Because it is always."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 585.0,
+            "end": 586.8,
+            "text": " I will not say always."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 586.8,
+            "end": 588.0,
+            "text": " In most of the applications."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 588.0,
+            "end": 588.5999999999999,
+            "text": " They are used."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 588.5999999999999,
+            "end": 589.0,
+            "text": " Okay."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 589.0,
+            "end": 589.5999999999999,
+            "text": " So."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 589.5999999999999,
+            "end": 591.4,
+            "text": " These are our hooks."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 591.4,
+            "end": 592.0,
+            "text": " Use effect."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 592.0,
+            "end": 593.0,
+            "text": " And use state."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 593.0,
+            "end": 596.5999999999999,
+            "text": " These are among the hooks that are going to be used a lot."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 596.5999999999999,
+            "end": 597.4,
+            "text": " And in the next video."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 597.4,
+            "end": 599.0,
+            "text": " We will see the use effect too."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 599.0,
+            "end": 600.4,
+            "text": " But in this video."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 600.4,
+            "end": 601.8,
+            "text": " I just want to tell you."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 601.8,
+            "end": 604.4,
+            "text": " That if you want to change the title of this page."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 604.4,
+            "end": 605.4,
+            "text": " Then what can you do?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 605.4,
+            "end": 607.4,
+            "text": " Go to index.html."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 607.4,
+            "end": 608.8,
+            "text": " And change the title of this."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 608.8,
+            "end": 610.0,
+            "text": " Suppose you are making a to-do app."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 610.0,
+            "end": 611.6,
+            "text": " Then you can write to-do list."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 611.6,
+            "end": 614.8,
+            "text": " And here if you want to put anything global."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 614.8,
+            "end": 618.0,
+            "text": " Any javascript or css."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 618.0,
+            "end": 619.4,
+            "text": " Which you want to come on every page."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 619.4,
+            "end": 621.1999999999999,
+            "text": " Then you can use it."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 621.1999999999999,
+            "end": 623.6,
+            "text": " Then if you want to change the title page by page."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 623.6,
+            "end": 626.1999999999999,
+            "text": " Then you can do document.titled is equal to."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 626.1999999999999,
+            "end": 627.4,
+            "text": " I will tell you all that later."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 627.4,
+            "end": 629.0,
+            "text": " How to make multiple pages."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 629.0,
+            "end": 631.0,
+            "text": " How to link those pages to each other."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 631.0,
+            "end": 632.0,
+            "text": " Now there is only one page."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 632.0,
+            "end": 635.1999999999999,
+            "text": " So does react help in making an application of only one page?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 635.2,
+            "end": 637.6,
+            "text": " No, you can make different pages."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 637.6,
+            "end": 639.6,
+            "text": " You can navigate from one page to another page."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 639.6,
+            "end": 642.0,
+            "text": " So we will talk about all these things in the coming videos."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 642.0,
+            "end": 644.0,
+            "text": " Now you access this playlist."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 644.0,
+            "end": 647.0,
+            "text": " And if you have not given a review in the first video."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 647.0,
+            "end": 648.6,
+            "text": " So please go to this first video."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 648.6,
+            "end": 649.6,
+            "text": " And give me a review."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 649.6,
+            "end": 650.8000000000001,
+            "text": " How did you like this course?"
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 650.8000000000001,
+            "end": 652.2,
+            "text": " That's all for now guys."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 652.2,
+            "end": 654.0,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 654.0,
+            "end": 656.4000000000001,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "107",
+            "title": "Hooks & State in React _ Sigma Web Development Course - Tutorial #107",
+            "start": 656.4,
+            "end": 678.1999999999999,
+            "text": " Outro Music."
+        }
+    ],
+    "text": " React has a concept of hooks. Hooks are basically some functions of React functional components. They enhance capabilities and add some features to it. Like useStateHook provides you with a state. We will see such hooks in the coming videos. But in today's video, we will understand what are hooks and how states can be made in React. You just have to like this video and write ReactOP in the comment section below. Let's go to the computer screen. Let's roll the intro. Alright guys, so we will start by creating a new VEET app. So in video number 107, I will create a new VEET app. And what will I write here? I will go to the VEET website and write VEET. And after writing VEET here, I will click on Get Started. Because I have to create a React app. I will click on React. And I will copy and paste all the commands there. This is the standard way. So let's do npm create VEET at the latest. And what will happen by doing this? A new app will be created here. So I will name the project StateIntro. Because I will tell you about the states. I will use the arrow key and select React. After selecting React, I will select JavaScript. And what will I do here? I will go inside StateIntro. This app is basically created by me. So I will open it in VS Code by pressing Shift-Right. And I will write npm install here. And I will tell you about the states and hooks here. So see what happens. What happens is that this app has been created as a basic React app. If I run npm dev here, a dev server will open. In which we have got an app of VEET plus React. If you look here, a counter is running. And you will see one most important thing. Whenever we work in React, our page does not reload. Which is amazing. Because whenever we work like this. If you say count is 29, then I can also do it by asking question mark count is equal to 2928. But what is happening here is that everything is happening without reloading the page. One of the biggest USP of React is that without reloading the page, you can switch from one page to the other. You can see the example of YouTube. If you click on YouTube, then see the page is not reloading. If you back, then see the page is not reloading. Simply you are coming to the page on which you have to go. And very smoothly only those things change. Which should actually change in the page. For example, if you navigate in YouTube, then the nav bar remains the same. And after that what happens is that this thing remains the same. Which should change, only that thing changes. So what are React hooks? Let's know about this. React hooks are some functions which help us to access React features in the functional component while being in React. What did I say? Let me explain. What happens is that when we make a React app here, then we have to make a state. This is the concept of state in React which I will tell you about. But before that I want to let you know what are hooks in general. So hooks in general are some functions. Like this is a use state. This is a function. What does it do? It provides us a state and a function which updates the state. That is, if I wrote count set count and I wrote is equal to use state zero, then it means that make a state called count. Listen to me carefully. Make a state called count. And make the initial value of that state called count zero. So the first argument of use state is the initial value. So the initial value of count is zero. And along with that make a function which helps to update this count. So what did I do here? I wrote count set count is equal to use state zero. Which means make a state called count whose initial value is zero. And there should be such a function set count. There should be such a function set count which can update this count. Okay? Are you getting it? So count is a state. This is its initial value. And this is a function which I can run and change the state at any time. And whenever I run set count, what will happen? Then wherever the value of count is, it will be updated. Whatever I gave to set count. Now how to use it? So see, we made a button here. We said count is count. Okay? And I do one thing. How about we code it from scratch? How about we code it from scratch? Okay? Let's code it from scratch. So what can we do here? We can say that there is a count. Okay? I will write here and I will write the count is. Then I will put curly brackets here because I am writing a value of JavaScript. Count. So I told you in the last video that whenever we have to put a JavaScript variable, then we use curly brackets like this. So what will happen? The count will come after writing zero. You can see here the count is. Now I will refresh it, so zero will come. Okay? So count is zero. Great. Very good. Count is zero. How about if I make the initial value of this count 10 and refresh it? So see here, count is 10. Because the initial value of count is 10. Now I am saying that whenever I make a button, now I will say that this is a button. Whenever you click on this button, the value of count will be updated. So I will make a function called onclick. And we will talk about it later on how to handle events. But for now, bear with me. It is a very simple thing. I have given a function called onclick here. So I have put onclick is equal to and then this curly bracket. Which means that I am going to write some JavaScript in it. And I will say that I am going to write a function. And I will make that function here. And I will say set count. And I will do count plus one. So whatever is the initial value of count plus one. So you see here I have updated count. So it will keep updating like this. I will refresh it. The initial value that was given 10 will come again. Okay? So here the button that I have made. What will it do? First of all, the value of count was zero here. Okay? Because the value of count was zero here. So what happened is that zero came here. The count is zero. Whenever I click on this button. So the value of count should be count plus one. Set count count plus one. Whatever I will give in set count. The value of count will be updated by it. So as soon as I do set count count plus one. So what will happen? That the value of count will be zero to one. One to two. Two to three. If I want, I can also make it minus one. It is not necessary. Suppose I make initial value 100. And set count minus one. So it will become a decrement counter. If I refresh it, then see. It will run in reverse. It is not necessary that it increases. Whatever value I put. If I put a fixed value. Suppose I write count multiply by. Or I make count star star two. Okay? So if I write 100 here. So what will it do? It will keep increasing. See infinity has happened at one time. Okay? So I am adding count is equal to count. Suppose I took two initial values. And if I refresh it. So initial value count is two. Then four. Then sixteen. Two hundred and fifty-six. And this is basically squaring. Okay? So I can do anything. If I give a constant in set count. Suppose four hundred and fifty-five. So whenever we click on update count. It will become four hundred and fifty-five. So as simple as that. Whatever you put. In this. State will be updated from there. Okay. Many people have confusion in their mind. And that is that why I can't do this. Let a is equal to five. Okay? I say here a. And after doing a. I say here. In this function. Many people have this doubt. And I will give the answer. And I say update a. a is equal to a plus one. So why can't we do this? So we can't do this. Why can't we do this? We can't do this because. This is a normal JavaScript variable. We said the count is a. The value of a is five. The count is five will be displayed. The matter ends there. Now when we click on the button. Is equal to update the value of a. Then the value of a will be updated. But the value that has been rendered here. That's done. Okay. What does use state do? Use state. Whatever value is being updated. It also keeps updating. So the work of this hook is. That brother if we are from set count. If we update the value of count. Then wherever the count is being used. It will update the count there. You can't do this like this. Because once you have. I mean you understand something like this. There is a JavaScript program. You printed the value of a. Once you have printed the value of a. Then the matter is over. It was printed. Now if you have changed the value of a. In the program later. Then it will not change. There is no guarantee of it. Because if it was like this. Then there is no need for react. We can do it in our normal JavaScript application. But no, it does not happen. Once one thing is rendered. Then it happens. But use state makes this thing possible. For us. Whenever we run this function. I will revert it again. Whenever we run this function. Then the value of our count. Update. So if I wrote here. Use state 0. And I wrote here. Set count count plus 1. I will make it normal again. Count plus 1. So you see I will refresh it. Then the value of the count will be updated. Will be fine. So this was our use state. I hope you understood. Now along with the use state. There are many more hooks. Which help us to use the additional features of react. Like use ref is a hook. Use context is a hook. There are many more hooks. Hooks in react. And if I talk about react hooks. So will I get a comprehensive list? We will see in the documentation of react. Now see. You can write the hooks of react yourself. But I will not talk about it. We will only talk about built-in hooks. Use state is a hook. Which does what? See here it is written. Hooks let you use different react features. From your components. You can either use the built-in hooks. Or combine them to build your own. You can also make your own hook. Now see here. State lets a component remember information. Like user input. Which we saw now. Remembered the value of the count. Whenever we updated the set count. Then our count was updated. On our page. Along with that there are many more hooks. Like use reducer. Use context. Use ref. There are many hooks. The most important among them is use state and use effect. If I choose my favorite hooks. Because it is always. I will not say always. In most of the applications. They are used. Okay. So. These are our hooks. Use effect. And use state. These are among the hooks that are going to be used a lot. And in the next video. We will see the use effect too. But in this video. I just want to tell you. That if you want to change the title of this page. Then what can you do? Go to index.html. And change the title of this. Suppose you are making a to-do app. Then you can write to-do list. And here if you want to put anything global. Any javascript or css. Which you want to come on every page. Then you can use it. Then if you want to change the title page by page. Then you can do document.titled is equal to. I will tell you all that later. How to make multiple pages. How to link those pages to each other. Now there is only one page. So does react help in making an application of only one page? No, you can make different pages. You can navigate from one page to another page. So we will talk about all these things in the coming videos. Now you access this playlist. And if you have not given a review in the first video. So please go to this first video. And give me a review. How did you like this course? That's all for now guys. Thank you so much guys for watching this video. And I will see you next time. Outro Music."
+}

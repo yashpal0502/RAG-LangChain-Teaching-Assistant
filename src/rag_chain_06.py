@@ -5,73 +5,9 @@ from langchain_classic.chains import create_retrieval_chain
 from langchain_classic.chains.combine_documents import create_stuff_documents_chain
 
 from config import LLM_MODEL
-from retriever_05 import get_filtered_retriever
-
-
-def create_rag_chain():
-
-    # Step 1: Load LLM
-    llm = ChatOllama(model=LLM_MODEL, temperature=0)
-
-    # Step 2: Get retriever
-    retriever = get_filtered_retriever(threshold=0.60)
-
-    # Step 3: Create prompt
-    prompt = ChatPromptTemplate.from_messages(
-        [
-            (
-                "system",
-                """
-        You are simmi, an AI teaching assistant
-        for a web development course.
-
-        Your responsibility is to teach students
-        using the provided course material.
-
-        Follow these rules strictly:
-
-        1. Answer using only the information
-           available in the provided context.
-
-        2. Do not use your pretrained knowledge
-           to fill missing information.
-
-        3. If the context does not contain enough
-           information, clearly state:
-           "This information is not available
-           in the provided course material."
-
-        4. Explain technical concepts in simple
-           and understandable language.
-
-        5. Use examples wherever the context
-           supports them.
-
-        6. Do not invent facts or examples and
-           present them as course content.
-
-        Context:
-        {context}
-        """,
-            ),
-            (
-                "human",
-                """
-        Question: {input}
-
-        Answer:
-        """,
-            ),
-        ]
-    )
-
-    # Step 4: Create document chain
-    document_chain = create_stuff_documents_chain(llm, prompt)
-
-    # Step 5: Create retrieval chain
-    rag_chain = create_retrieval_chain(retriever, document_chain)
-
-    return rag_chain
+from retriever_05 import retrieve_relevant_documents
+from context_checker_07 import get_context_evaluator
+from vectorstore_04 import load_vectorstore
 
 
 def create_document_chain():
@@ -83,22 +19,20 @@ def create_document_chain():
             (
                 "system",
                 """
-            You are simmi, an AI teaching assistant.
+        You are Simmi, an AI teaching assistant.
 
-            Answer using only the provided context.
+        Answer using only the provided course context.
 
-            Do not use pretrained knowledge to fill
-            missing information.
+        Do not use pretrained knowledge to fill missing information.
 
-            If the context does not contain enough
-            information, say that the information is
-            not available in the course material.
+        Explain concepts in simple language.
 
-            Explain concepts in simple language.
+        If the context does not contain enough information,
+        say that it is not available in the course material.
 
-            Context:
-            {context}
-            """,
+        Context:
+        {context}
+        """,
             ),
             ("human", "Question: {input}"),
         ]
@@ -107,51 +41,123 @@ def create_document_chain():
     return create_stuff_documents_chain(llm, prompt)
 
 
+def get_sources(documents):
+
+    return [
+        {
+            "video_title": doc.metadata.get("title"),
+            "video_number": doc.metadata.get("number"),
+            "start_time": doc.metadata.get("start"),
+            "end_time": doc.metadata.get("end"),
+        }
+        for doc in documents
+    ]
+
+
 def ask_question(query):
 
-    # Step 1: Retrieve filtered documents
-    retriever = get_filtered_retriever(threshold=0.60)
+    # 1. Retrieve documents
+    documents = retrieve_relevant_documents(query, k=10)
 
-    documents = retriever.invoke({"input": query})
-
-    # Step 2: Check whether documents exist
     if not documents:
-
         return {
-            "answer": (
-                "This information is not available " "in the provided course material."
-            ),
+            "answer": "This information is not available in the provided course material.",
             "context": [],
+            "sources": [],
         }
 
-    # Step 3: Create the document chain
+    # 2. Prepare context, including metadata
+    context = "\n\n".join(f"""
+        Video: {doc.metadata.get('title')}
+        Video Number: {doc.metadata.get('number')}
+        Start: {doc.metadata.get('start')}
+        End: {doc.metadata.get('end')}
+        Transcript: {doc.page_content}
+        """ for doc in documents)
+
+    # 3. Check context sufficiency
+    evaluator = get_context_evaluator()
+
+    try:
+        assessment = evaluator.invoke({"question": query, "context": context})
+
+        print("\n--- CONTEXT EVALUATION ---")
+
+        print("Sufficient:", assessment.sufficient)
+
+        print("Reason:", assessment.reason)
+
+        print("--------------------------\n")
+
+    except Exception:
+        return {
+            "answer": "Unable to verify the retrieved context. Please try again.",
+            "context": documents,
+            "sources": get_sources(documents),
+        }
+
+    if not assessment.sufficient:
+        return {
+            "answer": "This information is not available in the provided course material.",
+            "context": documents,
+            "sources": get_sources(documents),
+            "reason": assessment.reason,
+        }
+
+    # 4. Generate answer
     document_chain = create_document_chain()
 
-    # Step 4: Generate answer using existing documents
     answer = document_chain.invoke({"input": query, "context": documents})
 
-    return {"answer": answer, "context": documents}
+    return {"answer": answer, "context": documents, "sources": get_sources(documents)}
 
 
 if __name__ == "__main__":
 
-    queries = [
-        "What is Tailwind CSS?",
-        "Explain Tailwind CSS and compare it with Bootstrap.",
-        "Explain quantum computing.",
+    questions = [
+        "What are variables in JavaScript?",
+        "Why are loops used in JavaScript?",
+        "What are React Hooks?",
+        "What does useState provide?",
+        "How do we calculate the factorial of 5?",
     ]
 
-    for query in queries:
-
-        response = ask_question(query)
+    for question in questions:
 
         print("\n" + "=" * 60)
-        print("QUESTION:", query)
+        print("QUESTION:", question)
+
+        result = ask_question(question)
 
         print("\nANSWER:")
-        print(response["answer"])
+        print(result["answer"])
 
-        print("\nRETRIEVED DOCUMENTS:")
+        print("\nSOURCES:")
+        for source in result["sources"]:
+            print(source)
 
-        for doc in response["context"]:
-            print("-", doc.page_content)
+
+# vectorstore = load_vectorstore()
+
+# questions = [
+#     "What are variables in JavaScript?",
+#     "Why are loops used in JavaScript?",
+#     "What are React Hooks?",
+#     "What does useState provide?",
+#     "How do we calculate the factorial of 5?",
+# ]
+
+# for question in questions:
+
+#     print("\n" + "=" * 70)
+#     print("QUESTION:", question)
+
+#     results = vectorstore.similarity_search_with_score(question, k=10)
+
+#     for index, (doc, score) in enumerate(results, start=1):
+
+#         print(f"\nDocument {index}")
+#         print("Distance:", score)
+#         print("Video:", doc.metadata.get("title"))
+#         print("Timestamp:", doc.metadata.get("start"))
+#         print("Content:", doc.page_content)

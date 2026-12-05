@@ -47,6 +47,12 @@ def get_context_evaluator():
                 mark it as sufficient.
                 7. Mark it insufficient only when the relevant information is genuinely
                 missing or unrelated to the question.
+                8. If the context provides a formula, mathematical expression,
+                or calculation method that can be directly applied to answer
+                the question, mark the context as sufficient.
+                9. The context does not need to explicitly contain the final
+                calculated result if it provides all the necessary information
+                to derive that result.
 
                 Return your assessment in the required structured format.
 

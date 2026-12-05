@@ -41,17 +41,35 @@ def create_document_chain():
     return create_stuff_documents_chain(llm, prompt)
 
 
-def get_sources(documents):
+def format_timestamp(seconds):
+    seconds = int(seconds)
 
-    return [
-        {
-            "video_title": doc.metadata.get("title"),
-            "video_number": doc.metadata.get("number"),
-            "start_time": doc.metadata.get("start"),
-            "end_time": doc.metadata.get("end"),
-        }
-        for doc in documents
-    ]
+    hours, remainder = divmod(seconds, 3600)
+    minutes, seconds = divmod(remainder, 60)
+
+    if hours:
+        return f"{hours:02d}:{minutes:02d}:{seconds:02d}"
+
+    return f"{minutes:02d}:{seconds:02d}"
+
+
+def get_sources(documents):
+    sources = []
+
+    for doc in documents:
+        metadata = doc.metadata
+
+        sources.append(
+            {
+                "video_title": metadata.get("title"),
+                "video_number": metadata.get("number"),
+                "start_time": format_timestamp(metadata.get("start", 0)),
+                "end_time": format_timestamp(metadata.get("end", 0)),
+                "content": doc.page_content,
+            }
+        )
+
+    return sources
 
 
 def ask_question(query):
@@ -135,29 +153,3 @@ if __name__ == "__main__":
         print("\nSOURCES:")
         for source in result["sources"]:
             print(source)
-
-
-# vectorstore = load_vectorstore()
-
-# questions = [
-#     "What are variables in JavaScript?",
-#     "Why are loops used in JavaScript?",
-#     "What are React Hooks?",
-#     "What does useState provide?",
-#     "How do we calculate the factorial of 5?",
-# ]
-
-# for question in questions:
-
-#     print("\n" + "=" * 70)
-#     print("QUESTION:", question)
-
-#     results = vectorstore.similarity_search_with_score(question, k=10)
-
-#     for index, (doc, score) in enumerate(results, start=1):
-
-#         print(f"\nDocument {index}")
-#         print("Distance:", score)
-#         print("Video:", doc.metadata.get("title"))
-#         print("Timestamp:", doc.metadata.get("start"))
-#         print("Content:", doc.page_content)

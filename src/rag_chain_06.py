@@ -7,7 +7,11 @@ from langchain_classic.chains.combine_documents import create_stuff_documents_ch
 from config import LLM_MODEL
 from retriever_05 import retrieve_relevant_documents
 from context_checker_07 import get_context_evaluator
-from vectorstore_04 import load_vectorstore
+from context_optimizer_08 import (
+    remove_duplicate_documents,
+    remove_overlapping_content,
+    compress_context,
+)
 
 
 def create_document_chain():
@@ -74,7 +78,7 @@ def get_sources(documents):
 
 def ask_question(query):
 
-    # 1. Retrieve documents
+    # 1. Semantic retrieval + neighboring chunks
     documents = retrieve_relevant_documents(query, k=10)
 
     if not documents:
@@ -84,7 +88,31 @@ def ask_question(query):
             "sources": [],
         }
 
-    # 2. Prepare context, including metadata
+    print("After retrieval:", len(documents))
+
+    # 2. Remove exact duplicate documents
+    documents = remove_duplicate_documents(documents)
+
+    print("After duplicate removal:", len(documents))
+
+    # 3. Remove repeated sentences
+    documents = remove_overlapping_content(documents)
+
+    print("After overlap removal:", len(documents))
+
+    # 4. Batch contextual compression
+    documents = compress_context(query, documents, batch_size=10)
+
+    print("After contextual compression:", len(documents))
+
+    if not documents:
+        return {
+            "answer": "This information is not available in the provided course material.",
+            "context": [],
+            "sources": [],
+        }
+
+    # 5. Prepare context for evaluation
     context = "\n\n".join(f"""
         Video: {doc.metadata.get('title')}
         Video Number: {doc.metadata.get('number')}
@@ -93,21 +121,21 @@ def ask_question(query):
         Transcript: {doc.page_content}
         """ for doc in documents)
 
-    # 3. Check context sufficiency
+    # 6. Check context sufficiency
     evaluator = get_context_evaluator()
 
     try:
+
         assessment = evaluator.invoke({"question": query, "context": context})
 
         print("\n--- CONTEXT EVALUATION ---")
-
         print("Sufficient:", assessment.sufficient)
-
         print("Reason:", assessment.reason)
-
         print("--------------------------\n")
 
-    except Exception:
+    except Exception as e:
+        print("CONTEXT EVALUATOR ERROR:", repr(e))
+
         return {
             "answer": "Unable to verify the retrieved context. Please try again.",
             "context": documents,
@@ -115,6 +143,7 @@ def ask_question(query):
         }
 
     if not assessment.sufficient:
+
         return {
             "answer": "This information is not available in the provided course material.",
             "context": documents,
@@ -122,34 +151,22 @@ def ask_question(query):
             "reason": assessment.reason,
         }
 
-    # 4. Generate answer
+    # 7. Generate answer
     document_chain = create_document_chain()
 
     answer = document_chain.invoke({"input": query, "context": documents})
 
+    # 8. Return answer and source references
     return {"answer": answer, "context": documents, "sources": get_sources(documents)}
 
 
-if __name__ == "__main__":
+questions = ["What is the difference between let and const?", "What are React Hooks?"]
 
-    questions = [
-        "What are variables in JavaScript?",
-        "Why are loops used in JavaScript?",
-        "What are React Hooks?",
-        "What does useState provide?",
-        "How do we calculate the factorial of 5?",
-    ]
+for question in questions:
 
-    for question in questions:
+    print("\nQUESTION:", question)
 
-        print("\n" + "=" * 60)
-        print("QUESTION:", question)
+    result = ask_question(question)
 
-        result = ask_question(question)
-
-        print("\nANSWER:")
-        print(result["answer"])
-
-        print("\nSOURCES:")
-        for source in result["sources"]:
-            print(source)
+    print("\nANSWER:")
+    print(result["answer"])

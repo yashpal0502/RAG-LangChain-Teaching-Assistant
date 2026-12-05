@@ -10,54 +10,53 @@ from config import LLM_MODEL
 class ContextAssessment(BaseModel):
 
     sufficient: bool = Field(
-        description="Whether the context contains enough information to answer the complete question."
+        description="Whether the retrieved context is sufficient to answer the question."
     )
 
-    reason: str = Field(
-        description="Explain why the context is sufficient or insufficient."
-    )
+    reason: str = Field(description="A brief explanation of the decision.")
 
 
 def get_context_evaluator():
 
     llm = ChatOllama(model=LLM_MODEL, temperature=0)
 
-    parser = PydanticOutputParser(pydantic_object=ContextAssessment)
+    structured_llm = llm.with_structured_output(ContextAssessment, method="json_schema")
 
     prompt = ChatPromptTemplate.from_messages(
         [
             (
                 "system",
                 """
-                You are a context sufficiency evaluator for a RAG-based teaching assistant.
+            You are an AI teaching assistant for a web development course.
 
-                Your task is to determine whether the provided context contains enough
-                relevant information to answer the user's question.
+            Answer the user's question using only the provided context.
 
-                Follow these rules:
+            RULES:
 
-                1. Evaluate the information actually present in the context.
-                2. The context does NOT need to contain a complete textbook explanation.
-                3. A short definition, relevant fact, formula, example, or explanation
-                can be sufficient.
-                4. Do not demand additional examples or explanations if the question
-                can already be answered using the available information.
-                5. Do not reject context merely because it is brief.
-                6. If the context directly or indirectly answers the question,
-                mark it as sufficient.
-                7. Mark it insufficient only when the relevant information is genuinely
-                missing or unrelated to the question.
-                8. If the context provides a formula, mathematical expression,
-                or calculation method that can be directly applied to answer
-                the question, mark the context as sufficient.
-                9. The context does not need to explicitly contain the final
-                calculated result if it provides all the necessary information
-                to derive that result.
+            1. Use the retrieved context as your primary and only
+            source of factual information.
 
-                Return your assessment in the required structured format.
+            2. Do not invent facts, examples, function names,
+            methods, or technical concepts.
 
-                {format_instructions}
-                """,
+            3. If the context does not contain a specific detail,
+            do not guess or generate it.
+
+            4. Explain concepts in simple and beginner-friendly language.
+
+            5. Keep answers focused on the user's exact question.
+
+            6. Avoid unnecessary explanations or unrelated information.
+
+            7. Use code examples only when they are supported
+            by the context.
+
+            8. If the context does not contain enough information,
+            clearly state that the information is unavailable
+            in the provided course material.
+
+            Return a brief reason for your decision.
+            """,
             ),
             (
                 "human",
@@ -65,15 +64,11 @@ def get_context_evaluator():
             Question:
             {question}
 
-            Retrieved Context:
+            Context:
             {context}
             """,
             ),
         ]
     )
 
-    prompt = prompt.partial(format_instructions=parser.get_format_instructions())
-
-    evaluator = prompt | llm | parser
-
-    return evaluator
+    return prompt | structured_llm

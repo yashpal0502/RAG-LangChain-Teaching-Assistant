@@ -5,10 +5,7 @@ from .embeddings_03 import get_embedding_model
 from .config import vectorstore_dir, collection_name
 
 
-def create_vectorstore():
-    documents = load_documents()
-    if not documents:
-        raise ValueError("No documents found. Check your JSON directory.")
+def get_vectorstore():
 
     embeddings = get_embedding_model()
 
@@ -17,6 +14,16 @@ def create_vectorstore():
         embedding_function=embeddings,
         persist_directory=str(vectorstore_dir),
     )
+
+    return vectorstore
+
+
+def create_vectorstore():
+    documents = load_documents()
+    if not documents:
+        raise ValueError("No documents found. Check your JSON directory.")
+
+    vectorstore = get_vectorstore()
 
     ids = []
 
@@ -38,16 +45,7 @@ def create_vectorstore():
 
 
 def load_vectorstore():
-
-    embeddings = get_embedding_model()
-
-    vectorstore = Chroma(
-        collection_name=collection_name,
-        embedding_function=embeddings,
-        persist_directory=str(vectorstore_dir),
-    )
-
-    return vectorstore
+    return get_vectorstore()
 
 
 if __name__ == "__main__":

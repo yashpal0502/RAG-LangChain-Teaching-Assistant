@@ -291,7 +291,7 @@ def ask_question(query):
         return {
             "answer": "Unable to verify the retrieved context. Please try again.",
             "context": documents,
-            "sources": get_sources(documents),
+            "sources": [],
         }
 
     if not assessment.sufficient:
@@ -299,7 +299,7 @@ def ask_question(query):
         return {
             "answer": NOT_AVAILABLE_MESSAGE,
             "context": documents,
-            "sources": get_sources(documents),
+            "sources": [],
             "reason": assessment.reason,
         }
 

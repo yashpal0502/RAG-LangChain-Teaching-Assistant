@@ -2,7 +2,7 @@ import json
 
 from langchain_core.documents import Document
 
-from config import json_dir
+from .config import json_dir
 
 
 def load_documents():

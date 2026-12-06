@@ -18,11 +18,11 @@ const App = () => {
       setAnswer("");
       setSources([]);
 
-      const response = await axios.post("http://127.0.0.1:8000/ask", {
+      const response = await axios.post(`${import.meta.env.VITE_API_URL}/ask`, {
         question: question,
       });
 
-      console.log("Complete API Response:", response.data);
+      // console.log("Complete API Response:", response.data);
 
       setAnswer(response.data.answer);
       setSources(response.data.sources || []);

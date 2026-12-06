@@ -1,0 +1,16 @@
+# RAG Teaching Assistant - Python dependencies
+
+# FastAPI backend
+fastapi
+uvicorn[standard]
+pydantic
+
+# LangChain and RAG
+langchain-core
+langchain-classic
+langchain-ollama
+langchain-chroma
+
+
+# Audio transcription (used by preprocessing_01.py)
+openai-whisper

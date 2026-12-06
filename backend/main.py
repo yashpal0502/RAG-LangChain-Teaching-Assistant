@@ -36,12 +36,12 @@ def home():
 @app.post("/ask")
 def ask(request: QuestionRequest):
 
+    question = request.question.strip()
+
+    if not question:
+        raise HTTPException(status_code=400, detail="Question cannot be empty")
+
     try:
-        question = request.question.strip()
-
-        if not question:
-            raise HTTPException(status_code=400, detail="Question cannot be empty")
-
         result = ask_question(question)
 
         return {
@@ -49,9 +49,6 @@ def ask(request: QuestionRequest):
             "answer": result["answer"],
             "sources": result["sources"],
         }
-
-    except HTTPException:
-        raise
 
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))

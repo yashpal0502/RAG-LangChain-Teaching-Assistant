@@ -1,5 +1,6 @@
 import re
 from langchain_ollama import ChatOllama
+from langchain_core.documents import Document
 from .config import LLM_MODEL
 
 
@@ -42,8 +43,6 @@ def remove_overlapping_content(documents):
         if unique_sentences:
 
             new_content = " ".join(unique_sentences)
-
-            from langchain_core.documents import Document
 
             optimized_docs.append(
                 Document(page_content=new_content, metadata=doc.metadata)

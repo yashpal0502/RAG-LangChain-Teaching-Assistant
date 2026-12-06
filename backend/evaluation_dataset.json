@@ -1,0 +1,167 @@
+[
+  {
+    "id": "Q01",
+    "question": "What are JavaScript variables?",
+    "category": "conceptual",
+    "expected_answer": "Variables are containers in which data can be stored and later used.",
+    "relevant_sources": [
+      {
+        "video_number": "55",
+        "start": 4.88,
+        "end": 8.84
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "Which keywords are discussed for declaring variables in JavaScript?",
+    "category": "factual",
+    "expected_answer": "The lesson discusses var, let, and const.",
+    "relevant_sources": [
+      {
+        "video_number": "55",
+        "start": 8.84,
+        "end": 14.32
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "What is the difference between var and let in terms of scope in JavaScript?",
+    "category": "comparison",
+    "expected_answer": "The let keyword is block-scoped, meaning it is accessible only within the block where it is declared. The var keyword is not block-scoped and can be accessed outside the block in which it is declared, subject to its function or global scope.",
+    "relevant_sources": [
+      {
+        "video_number": 55,
+        "start": 604.92,
+        "end": 608.92
+      },
+      {
+        "video_number": 55,
+        "start": 633.92,
+        "end": 636.92
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "Why are loops used in JavaScript?",
+    "category": "conceptual",
+    "expected_answer": "Loops are used to repeat instructions or a block of code instead of writing the same instructions repeatedly.",
+    "relevant_sources": [
+      {
+        "video_number": "57",
+        "start": 12.0,
+        "end": 16.0
+      },
+      {
+        "video_number": "57",
+        "start": 138.0,
+        "end": 153.0
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "How many types of loops are discussed in the JavaScript loops lesson?",
+    "category": "factual",
+    "expected_answer": "The instructor says there are five types of loops in JavaScript.",
+    "relevant_sources": [
+      {
+        "video_number": "57",
+        "start": 148.0,
+        "end": 153.0
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "What is the factorial exercise in video 65 about?",
+    "category": "course_navigation",
+    "expected_answer": "Video 65 is an exercise about calculating the factorial of a number.",
+    "relevant_sources": [
+      {
+        "video_number": "65",
+        "start": 0.0,
+        "end": 20.0
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "Where does the instructor introduce the Tailwind CSS card-design exercise?",
+    "category": "navigation",
+    "expected_answer": "The exercise is introduced in video 100, Exercise 17 - Design This Layout, at approximately 00:46 when the instructor says they will do a card-designing exercise with Tailwind CSS.",
+    "relevant_sources": [
+      {
+        "video_number": "100",
+        "start": 46.14,
+        "end": 56.04
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "What does the instructor ask students to create using Tailwind CSS in Exercise 17?",
+    "category": "procedural",
+    "expected_answer": "Students are asked to design a basic layout/card design using Tailwind CSS.",
+    "relevant_sources": [
+      {
+        "video_number": "100",
+        "start": 46.14,
+        "end": 68.8
+      },
+      {
+        "video_number": "100",
+        "start": 77.8,
+        "end": 80.46
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "What are React Hooks?",
+    "category": "conceptual",
+    "expected_answer": "React Hooks are functions that help functional components access React features.",
+    "relevant_sources": [
+      {
+        "video_number": "107",
+        "start": 153.8,
+        "end": 162.4
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "What does useState provide?",
+    "category": "conceptual",
+    "expected_answer": "useState provides a state and a function that updates that state.",
+    "relevant_sources": [
+      {
+        "video_number": "107",
+        "start": 184.2,
+        "end": 189.2
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "What is the purpose of the Flexbox exercise introduced in video 41?",
+    "category": "conceptual",
+    "expected_answer": "The exercise is intended to practise using CSS Flexbox for arranging and aligning elements in a layout.",
+    "relevant_sources": [
+      {
+        "video_number": "41",
+        "start": 0.0,
+        "end": 30.0
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "Explain quantum computing.",
+    "category": "out_of_context",
+    "expected_answer": "The supplied course transcripts do not provide enough information to answer this question.",
+    "relevant_sources": []
+  }
+]

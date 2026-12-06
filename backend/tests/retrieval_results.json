@@ -1,0 +1,115 @@
+{
+    "semantic_results": [
+        {
+            "id": "Q01",
+            "question": "What are JavaScript variables?",
+            "relevant_chunks": 1,
+            "retrieved_relevant": 0,
+            "precision": 0.0,
+            "source_recall": 0.0,
+            "reciprocal_rank": 0,
+            "hit": 0
+        },
+        {
+            "id": "Q02",
+            "question": "Which keywords are discussed for declaring variables in JavaScript?",
+            "relevant_chunks": 2,
+            "retrieved_relevant": 0,
+            "precision": 0.0,
+            "source_recall": 0.0,
+            "reciprocal_rank": 0,
+            "hit": 0
+        },
+        {
+            "id": "Q03",
+            "question": "What is the difference between var and let in terms of scope in JavaScript?",
+            "relevant_chunks": 4,
+            "retrieved_relevant": 0,
+            "precision": 0.0,
+            "source_recall": 0.0,
+            "reciprocal_rank": 0,
+            "hit": 0
+        },
+        {
+            "id": "Q04",
+            "question": "Why are loops used in JavaScript?",
+            "relevant_chunks": 6,
+            "retrieved_relevant": 3,
+            "precision": 0.6,
+            "source_recall": 1.0,
+            "reciprocal_rank": 1.0,
+            "hit": 1
+        },
+        {
+            "id": "Q05",
+            "question": "How many types of loops are discussed in the JavaScript loops lesson?",
+            "relevant_chunks": 2,
+            "retrieved_relevant": 1,
+            "precision": 0.2,
+            "source_recall": 1.0,
+            "reciprocal_rank": 1.0,
+            "hit": 1
+        },
+        {
+            "id": "Q06",
+            "question": "What is the factorial exercise in video 65 about?",
+            "relevant_chunks": 6,
+            "retrieved_relevant": 0,
+            "precision": 0.0,
+            "source_recall": 0.0,
+            "reciprocal_rank": 0,
+            "hit": 0
+        },
+        {
+            "id": "Q08",
+            "question": "What does the instructor ask students to create using Tailwind CSS in Exercise 17?",
+            "relevant_chunks": 8,
+            "retrieved_relevant": 3,
+            "precision": 0.6,
+            "source_recall": 1.0,
+            "reciprocal_rank": 0.5,
+            "hit": 1
+        },
+        {
+            "id": "Q09",
+            "question": "What are React Hooks?",
+            "relevant_chunks": 1,
+            "retrieved_relevant": 0,
+            "precision": 0.0,
+            "source_recall": 0.0,
+            "reciprocal_rank": 0,
+            "hit": 0
+        },
+        {
+            "id": "Q10",
+            "question": "What does useState provide?",
+            "relevant_chunks": 1,
+            "retrieved_relevant": 0,
+            "precision": 0.0,
+            "source_recall": 0.0,
+            "reciprocal_rank": 0,
+            "hit": 0
+        },
+        {
+            "id": "Q11",
+            "question": "What is the purpose of the Flexbox exercise introduced in video 41?",
+            "relevant_chunks": 10,
+            "retrieved_relevant": 3,
+            "precision": 0.6,
+            "source_recall": 1.0,
+            "reciprocal_rank": 0.5,
+            "hit": 1
+        }
+    ],
+    "keyword_results": [
+        {
+            "id": "Q07",
+            "question": "Where does the instructor introduce the Tailwind CSS card-design exercise?",
+            "keyword": "card",
+            "total_matches": 1,
+            "relevant_matches": 1,
+            "keyword_hit": 1,
+            "earliest_source_correct": 1
+        }
+    ]
+}

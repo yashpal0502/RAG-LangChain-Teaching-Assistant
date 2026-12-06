@@ -28,9 +28,10 @@ def retrieve_relevant_documents(query, k=10, window=10):
     # Step 1: Semantic retrieval
     results = vectorstore.similarity_search_with_score(query, k=k)
 
-    retrieved_docs = [doc for doc, distance in results]
+    retrieved_docs = [doc for doc, _ in results]
 
     expanded_docs = []
+    video_documents_cache = {}
 
     # Step 2: Find neighboring chunks
     for doc in retrieved_docs:
@@ -46,9 +47,12 @@ def retrieve_relevant_documents(query, k=10, window=10):
             continue
 
         # Fetch documents from the same video
-        video_docs = vectorstore.get(
-            where={"title": video_title}, include=["documents", "metadatas"]
-        )
+        if video_title not in video_documents_cache:
+            video_documents_cache[video_title] = vectorstore.get(
+                where={"title": video_title}, include=["documents", "metadatas"]
+            )
+
+        video_docs = video_documents_cache[video_title]
 
         # Step 3: Select chunks within the time window
         for content, nearby_metadata in zip(
